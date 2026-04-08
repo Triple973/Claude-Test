@@ -1,0 +1,2 @@
+# CHRO Program - no external dependencies required
+# Uses only Python standard library (dataclasses, json, uuid, datetime, enum)
