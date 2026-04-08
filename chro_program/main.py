@@ -168,8 +168,14 @@ class CHROProgram:
 
 
 def main():
-    program = CHROProgram()
-    program.run()
+    import sys
+    # If any arguments are passed (beyond the script name), use the CLI mode
+    if len(sys.argv) > 1:
+        from chro_program.cli import run_cli
+        sys.exit(run_cli())
+    else:
+        program = CHROProgram()
+        program.run()
 
 
 if __name__ == "__main__":
